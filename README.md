@@ -131,8 +131,9 @@ COFFEE-app/
 │   ├── modal.css          # モーダルスタイル
 │   └── responsive.css     # レスポンシブ対応
 ├── README.md              # このファイル
-├── PROJECT_STATUS.md      # 開発進捗・ロードマップ
-└── FUTURE_FEATURES.md     # 今後の機能拡張案
+└── docs/                  # ドキュメント類
+    ├── PROJECT_STATUS.md      # 開発進捗・ロードマップ
+    └── FUTURE_FEATURES.md     # 今後の機能拡張案
 ```
 
 ---
@@ -161,7 +162,7 @@ COFFEE-app/
 - [ ] タグ機能
 - [ ] 統計・分析機能（月別グラフなど）
 
-詳細は [FUTURE_FEATURES.md](./FUTURE_FEATURES.md) を参照。
+詳細は [docs/FUTURE_FEATURES.md](./docs/FUTURE_FEATURES.md) を参照。
 
 ### ミニSNS版（将来の別プロジェクト）
 - Firebase連携（Firestore + Authentication）
@@ -170,7 +171,7 @@ COFFEE-app/
 - フォロー機能
 - タイムライン表示
 
-詳細は [PERSONAL_VERSION_PLAN.md](./PERSONAL_VERSION_PLAN.md) を参照。
+詳細は [docs/PERSONAL_VERSION_PLAN.md](./docs/PERSONAL_VERSION_PLAN.md) を参照。
 
 ---
 
